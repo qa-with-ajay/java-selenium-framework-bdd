@@ -1,0 +1,8 @@
+[
+  {
+    "env": "qa",
+    "browser": "msedge",
+    "remote": "false",
+    "headless": "false"
+  }
+]

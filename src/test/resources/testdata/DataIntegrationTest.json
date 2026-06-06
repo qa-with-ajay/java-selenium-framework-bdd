@@ -1,0 +1,17 @@
+{
+  "TC_01": {
+    "username": "Admin1",
+    "password": "admin123",
+    "expected": "success"
+  },
+  "TC_02": {
+    "username": "Admin2",
+    "password": "admin456",
+    "expected": "failure"
+  },
+  "TC_03": {
+    "username": "User1",
+    "password": "user123",
+    "expected": "success"
+  }
+}

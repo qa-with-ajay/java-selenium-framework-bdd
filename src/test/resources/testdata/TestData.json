@@ -1,0 +1,7 @@
+{
+  "dataset": [
+    { "username": "Admin1", "password": "admin123", "expected": "success" },
+    { "username": "Admin2", "password": "admin456", "expected": "failure" },
+    { "username": "User1", "password": "user123", "expected": "success" }
+  ]
+}
